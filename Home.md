@@ -1,1 +1,1 @@
-Welcome to the kronika wiki!
+# Witamy w dokumentacji Kroniki Parafii Matki Boskiej Częstochowskiej w Katowicach Podlesiu
